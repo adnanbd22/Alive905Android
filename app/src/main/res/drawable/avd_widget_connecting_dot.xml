@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/vd_widget_connecting_dot">
+    <target
+        android:name="dot_halo_group"
+        android:animation="@animator/widget_dot_pulse" />
+    <target
+        android:name="dot_halo_path"
+        android:animation="@animator/widget_dot_halo_alpha" />
+</animated-vector>

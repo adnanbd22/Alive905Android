@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Alive905Radio" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.Alive905Radio.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFF2F2F7</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Alive905Radio</item>
+    </style>
+</resources>

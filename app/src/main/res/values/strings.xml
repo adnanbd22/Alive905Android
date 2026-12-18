@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alive 90.5FM</string>
+    <string name="notification_connecting">Connecting…</string>
+    <string name="shortcut_listen_live_short">Listen Live</string>
+    <string name="shortcut_listen_live_long">Listen Live to Alive 90.5FM</string>
+    <string name="shortcut_guide_short">Program Guide</string>
+    <string name="shortcut_guide_long">Open Alive 90.5FM Program Guide</string>
+    <string name="shortcut_programs_short">Programs</string>
+    <string name="shortcut_programs_long">Browse Alive 90.5FM Programs</string>
+    <string name="widget_description">Quickly play Alive 90.5FM live radio and see what is on air.</string>
+    <string name="widget_preview_badge">ALIVE 90.5FM</string>
+    <string name="widget_preview_title">Alive 90.5FM Live</string>
+    <string name="widget_preview_subtitle">Tap Play to Listen Live</string>
+    <string name="widget_connecting_badge">CONNECTING…</string>
+    <string name="widget_live_badge">ON AIR • LIVE</string>
+    <string name="widget_play_live">Play Alive 90.5FM Live</string>
+    <string name="widget_stop_live">Stop Alive 90.5FM Live</string>
+</resources>

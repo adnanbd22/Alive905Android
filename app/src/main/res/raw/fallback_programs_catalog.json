@@ -1,0 +1,200 @@
+{
+  "Monday": [
+    {
+      "programId": "music-overnight",
+      "name": "Music Overnight",
+      "showType": "Music \u2022 70s to Now",
+      "startTime": "00:00",
+      "endTime": "07:00",
+      "description": "Non-stop hits from the 70s to now across Sydney's Hills & Parramatta."
+    },
+    {
+      "programId": "monday-breakfast-show",
+      "name": "Monday Breakfast Show",
+      "showType": "Breakfast",
+      "startTime": "07:00",
+      "endTime": "09:00",
+      "description": "Local news, traffic, weather, and upbeat morning music."
+    },
+    {
+      "programId": "monday-drive",
+      "name": "Monday Drive",
+      "showType": "Drive",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "description": "Your drive home with local stories and great music."
+    },
+    {
+      "programId": "rock-n-roll-smorgasbord",
+      "name": "Rock 'n Roll Smorgasbord",
+      "showType": "Music \u2022 Rock 'n Roll",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "description": "Classic rock 'n roll and rockabilly favourites."
+    }
+  ],
+  "Tuesday": [
+    {
+      "programId": "music-overnight",
+      "name": "Music Overnight",
+      "showType": "Music \u2022 70s to Now",
+      "startTime": "00:00",
+      "endTime": "07:00",
+      "description": "Non-stop hits from the 70s to now."
+    },
+    {
+      "programId": "tuesday-breakfast-show",
+      "name": "Tuesday Breakfast Show",
+      "showType": "Breakfast",
+      "startTime": "07:00",
+      "endTime": "09:00",
+      "description": "Start your Tuesday with Alive 90.5FM."
+    },
+    {
+      "programId": "tuesday-drive",
+      "name": "Tuesday Drive",
+      "showType": "Drive",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "description": "Afternoon drive music and community updates."
+    },
+    {
+      "programId": "australian-spectrum-show",
+      "name": "The Australian Spectrum Show",
+      "showType": "Music \u2022 Australian",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "description": "Celebrating Australian independent and classic artists."
+    }
+  ],
+  "Wednesday": [
+    {
+      "programId": "music-overnight",
+      "name": "Music Overnight",
+      "showType": "Music \u2022 70s to Now",
+      "startTime": "00:00",
+      "endTime": "07:00",
+      "description": "Non-stop hits from the 70s to now."
+    },
+    {
+      "programId": "wednesday-breakfast-show",
+      "name": "Wednesday Breakfast Show",
+      "showType": "Breakfast",
+      "startTime": "07:00",
+      "endTime": "09:00",
+      "description": "Midweek morning radio for The Hills and Cumberland."
+    },
+    {
+      "programId": "wednesday-drive",
+      "name": "Wednesday Drive",
+      "showType": "Drive",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "description": "Hump-day drive home with Alive 90.5FM."
+    }
+  ],
+  "Thursday": [
+    {
+      "programId": "music-overnight",
+      "name": "Music Overnight",
+      "showType": "Music \u2022 70s to Now",
+      "startTime": "00:00",
+      "endTime": "07:00",
+      "description": "Non-stop hits from the 70s to now."
+    },
+    {
+      "programId": "thursday-breakfast-show",
+      "name": "Thursday Breakfast Show",
+      "showType": "Breakfast",
+      "startTime": "07:00",
+      "endTime": "09:00",
+      "description": "Thursday morning news, chat, and music."
+    },
+    {
+      "programId": "thursday-drive",
+      "name": "Thursday Drive",
+      "showType": "Drive",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "description": "Thursday drive home on Alive 90.5FM."
+    }
+  ],
+  "Friday": [
+    {
+      "programId": "music-overnight",
+      "name": "Music Overnight",
+      "showType": "Music \u2022 70s to Now",
+      "startTime": "00:00",
+      "endTime": "07:00",
+      "description": "Non-stop hits from the 70s to now."
+    },
+    {
+      "programId": "friday-breakfast-show",
+      "name": "Friday Breakfast Show",
+      "showType": "Breakfast",
+      "startTime": "07:00",
+      "endTime": "09:00",
+      "description": "Kick off Friday morning with Alive 90.5FM."
+    },
+    {
+      "programId": "friday-drive",
+      "name": "Friday Drive",
+      "showType": "Drive",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "description": "Welcome the weekend with Friday Drive."
+    },
+    {
+      "programId": "jukebox-jive",
+      "name": "Jukebox Jive",
+      "showType": "Music \u2022 Retro",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "description": "Classic retro hits and jukebox favourites."
+    }
+  ],
+  "Saturday": [
+    {
+      "programId": "positive-energy-show",
+      "name": "Positive Energy Show",
+      "showType": "Talk & Music",
+      "startTime": "08:00",
+      "endTime": "10:00",
+      "description": "Uplifting conversations, local guests, and positive music."
+    },
+    {
+      "programId": "india-connect",
+      "name": "India Connect",
+      "showType": "Cultural \u2022 Indian",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "description": "Music, culture, and news connecting the Indian community."
+    },
+    {
+      "programId": "beyond-the-pit",
+      "name": "Beyond the Pit",
+      "showType": "Music \u2022 Heavy Metal",
+      "startTime": "22:00",
+      "endTime": "00:00",
+      "description": "Heavy metal and hard rock late Saturday night."
+    }
+  ],
+  "Sunday": [
+    {
+      "programId": "keeping-jazz-alive",
+      "name": "Keeping Jazz Alive",
+      "showType": "Music \u2022 Jazz",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "description": "Classic and contemporary jazz curated by local presenters."
+    },
+    {
+      "programId": "sunday-sports-roundup",
+      "name": "Sunday Sports Roundup",
+      "showType": "Sports",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "description": "Local and national sports results, interviews, and commentary."
+    }
+  ]
+}

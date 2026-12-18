@@ -1,0 +1,2 @@
+# Copy or add to local.properties (already git-ignored) to enable audiometa.io metadata fallback
+AUDIOMETA_API_KEY=amsk_YOUR_API_KEY

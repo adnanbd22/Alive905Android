@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#161B22"
+        android:pathData="M24,4C12.954,4 4,12.954 4,24s8.954,20 20,20 20,-8.954 20,-20S35.046,4 24,4z" />
+    <!-- Outer vinyl Q ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23.5,11A12.5,12.5 0,1 1,11 23.5,12.5 12.5 0,0 1,23.5 11z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+    <!-- Inner vinyl groove highlight arcs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15.8,21.5A8,8 0,0 1,21.5 15.8"
+        android:strokeColor="#9FB3C8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.2,25.5A8,8 0,0 1,25.5 31.2"
+        android:strokeColor="#9FB3C8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+    <!-- Center vinyl spindle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M23.5,20.3A3.2,3.2 0,1 1,20.3 23.5,3.2 3.2 0,0 1,23.5 20.3z" />
+    <!-- Q diagonal tail -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29.4,29.4L36.2,36.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+</vector>

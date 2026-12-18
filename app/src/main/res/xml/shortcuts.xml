@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="listen_live"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_live"
+        android:shortcutShortLabel="@string/shortcut_listen_live_short"
+        android:shortcutLongLabel="@string/shortcut_listen_live_long">
+        <intent
+            android:action="au.com.alive905.radio.ACTION_SHORTCUT_LISTEN_LIVE"
+            android:targetPackage="au.com.alive905.radio"
+            android:targetClass="au.com.alive905.radio.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="program_guide"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_guide"
+        android:shortcutShortLabel="@string/shortcut_guide_short"
+        android:shortcutLongLabel="@string/shortcut_guide_long">
+        <intent
+            android:action="au.com.alive905.radio.ACTION_SHORTCUT_PROGRAM_GUIDE"
+            android:targetPackage="au.com.alive905.radio"
+            android:targetClass="au.com.alive905.radio.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="programs"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_programs"
+        android:shortcutShortLabel="@string/shortcut_programs_short"
+        android:shortcutLongLabel="@string/shortcut_programs_long">
+        <intent
+            android:action="au.com.alive905.radio.ACTION_SHORTCUT_PROGRAMS"
+            android:targetPackage="au.com.alive905.radio"
+            android:targetClass="au.com.alive905.radio.MainActivity" />
+    </shortcut>
+</shortcuts>

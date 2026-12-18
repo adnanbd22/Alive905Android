@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:minHeight="64dp">
+
+    <!-- Layer 1: Smooth Background Card Crossfade (Idle <-> Live Ambient Sheen) -->
+    <ViewFlipper
+        android:id="@+id/widget_bg_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:animateFirstView="false"
+        android:autoStart="false"
+        android:inAnimation="@anim/widget_glow_in"
+        android:outAnimation="@anim/widget_glow_out">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_widget_card_idle"
+            android:importantForAccessibility="no" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_widget_card_live"
+            android:importantForAccessibility="no" />
+    </ViewFlipper>
+
+    <!-- Layer 2: Interactive Foreground Content with Tactile Ripple -->
+    <LinearLayout
+        android:id="@+id/widget_body_click_target"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_widget_card_ripple"
+        android:baselineAligned="false"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="11dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp">
+
+        <!-- Logo Container with Smoothly Fading 5-Color Animated Halo Ring -->
+        <FrameLayout
+            android:layout_width="54dp"
+            android:layout_height="54dp">
+
+            <ViewFlipper
+                android:id="@+id/widget_glow_flipper"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:animateFirstView="false"
+                android:autoStart="false"
+                android:inAnimation="@anim/widget_glow_in"
+                android:outAnimation="@anim/widget_glow_out">
+
+                <!-- Child 0: Glow Off (Idle) -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no" />
+
+                <!-- Child 1: 60fps Rotating 5-Color Alive Glow Ring (Connecting / Live) -->
+                <ProgressBar
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:indeterminate="true"
+                    android:indeterminateDrawable="@drawable/avd_widget_glow_ring"
+                    android:indeterminateOnly="true"
+                    android:maxHeight="54dp"
+                    android:maxWidth="54dp"
+                    android:minHeight="54dp"
+                    android:minWidth="54dp" />
+            </ViewFlipper>
+
+            <ImageView
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_widget_logo_preview"
+                android:contentDescription="@string/app_name"
+                android:padding="4dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/alive_logo" />
+        </FrameLayout>
+
+        <!-- Center Metadata Column: Smooth Badge Flipper + Double-Buffered Track Text Flipper -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="9dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Status Pill Flipper: 0=IDLE, 1=CONNECTING, 2=LIVE -->
+            <ViewFlipper
+                android:id="@+id/widget_badge_flipper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:animateFirstView="false"
+                android:autoStart="false"
+                android:inAnimation="@anim/widget_badge_in"
+                android:outAnimation="@anim/widget_badge_out">
+
+                <!-- Child 0: Idle Badge -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/widget_preview_badge"
+                    android:textColor="#1CB5E0"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <!-- Child 1: Connecting Badge (Alive Orange pulsing dot) -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ProgressBar
+                        android:layout_width="9dp"
+                        android:layout_height="9dp"
+                        android:layout_marginEnd="5dp"
+                        android:indeterminate="true"
+                        android:indeterminateDrawable="@drawable/avd_widget_connecting_dot"
+                        android:indeterminateOnly="true"
+                        android:maxHeight="9dp"
+                        android:maxWidth="9dp"
+                        android:minHeight="9dp"
+                        android:minWidth="9dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/widget_connecting_badge"
+                        android:textColor="#F0722E"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Child 2: Live On Air Badge + Pulsing Magenta Dot + Animated 3-Bar Equalizer -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ProgressBar
+                        android:layout_width="9dp"
+                        android:layout_height="9dp"
+                        android:layout_marginEnd="5dp"
+                        android:indeterminate="true"
+                        android:indeterminateDrawable="@drawable/avd_widget_live_dot"
+                        android:indeterminateOnly="true"
+                        android:maxHeight="9dp"
+                        android:maxWidth="9dp"
+                        android:minHeight="9dp"
+                        android:minWidth="9dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/widget_live_badge"
+                        android:textColor="#E81C7B"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <ProgressBar
+                        android:layout_width="13dp"
+                        android:layout_height="11dp"
+                        android:layout_marginStart="6dp"
+                        android:indeterminate="true"
+                        android:indeterminateDrawable="@drawable/avd_widget_equalizer"
+                        android:indeterminateOnly="true"
+                        android:maxHeight="11dp"
+                        android:maxWidth="13dp"
+                        android:minHeight="11dp"
+                        android:minWidth="13dp" />
+                </LinearLayout>
+            </ViewFlipper>
+
+            <!-- Double-Buffered Title & Subtitle Flipper for Smooth Track/Show Crossfades -->
+            <ViewFlipper
+                android:id="@+id/widget_text_flipper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:animateFirstView="false"
+                android:autoStart="false"
+                android:inAnimation="@anim/widget_text_in"
+                android:outAnimation="@anim/widget_text_out">
+
+                <!-- Slot A (Child 0) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/widget_title_a"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/widget_preview_title"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/widget_subtitle_a"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/widget_preview_subtitle"
+                        android:textColor="#B8B8C2"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <!-- Slot B (Child 1) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/widget_title_b"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/widget_preview_title"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/widget_subtitle_b"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/widget_preview_subtitle"
+                        android:textColor="#B8B8C2"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </ViewFlipper>
+        </LinearLayout>
+
+        <!-- Action Button Morphing Flipper: 0=PLAY, 1=CONNECTING SPINNER, 2=STOP -->
+        <ViewFlipper
+            android:id="@+id/widget_action_flipper"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:animateFirstView="false"
+            android:autoStart="false"
+            android:clickable="true"
+            android:focusable="true"
+            android:inAnimation="@anim/widget_btn_in"
+            android:outAnimation="@anim/widget_btn_out">
+
+                <!-- Child 0: Idle Play Button -->
+                <FrameLayout
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_widget_btn_idle"
+                    android:contentDescription="@string/widget_play_live"
+                    android:duplicateParentState="true">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="2dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_widget_play" />
+                </FrameLayout>
+
+                <!-- Child 1: Connecting Animated Spinner -->
+                <FrameLayout
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_widget_btn_connecting"
+                    android:contentDescription="@string/notification_connecting"
+                    android:duplicateParentState="true">
+
+                    <ProgressBar
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_gravity="center"
+                        android:indeterminate="true"
+                        android:indeterminateDrawable="@drawable/avd_widget_spinner"
+                        android:indeterminateOnly="true"
+                        android:maxHeight="24dp"
+                        android:maxWidth="24dp"
+                        android:minHeight="24dp"
+                        android:minWidth="24dp" />
+                </FrameLayout>
+
+                <!-- Child 2: Live Stop Button -->
+                <FrameLayout
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_widget_btn_live"
+                    android:contentDescription="@string/widget_stop_live"
+                    android:duplicateParentState="true">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_widget_stop" />
+                </FrameLayout>
+        </ViewFlipper>
+    </LinearLayout>
+</FrameLayout>

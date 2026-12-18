@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="14dp"
+    android:height="12dp"
+    android:viewportWidth="16"
+    android:viewportHeight="14">
+    <group
+        android:name="eq_bar_1"
+        android:pivotX="2.5"
+        android:pivotY="13">
+        <path
+            android:fillColor="#E81C7B"
+            android:pathData="M1.2,2.5 C1.2,1.8 1.8,1.2 2.5,1.2 C3.2,1.2 3.8,1.8 3.8,2.5 L3.8,13 L1.2,13 Z" />
+    </group>
+    <group
+        android:name="eq_bar_2"
+        android:pivotX="8"
+        android:pivotY="13">
+        <path
+            android:fillColor="#1CB5E0"
+            android:pathData="M6.7,2.0 C6.7,1.3 7.3,0.7 8.0,0.7 C8.7,0.7 9.3,1.3 9.3,2.0 L9.3,13 L6.7,13 Z" />
+    </group>
+    <group
+        android:name="eq_bar_3"
+        android:pivotX="13.5"
+        android:pivotY="13">
+        <path
+            android:fillColor="#F0722E"
+            android:pathData="M12.2,2.5 C12.2,1.8 12.8,1.2 13.5,1.2 C14.2,1.2 14.8,1.8 14.8,2.5 L14.8,13 L12.2,13 Z" />
+    </group>
+</vector>

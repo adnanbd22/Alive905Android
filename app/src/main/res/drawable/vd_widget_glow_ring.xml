@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="54dp"
+    android:height="54dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <group
+        android:name="ring_group"
+        android:pivotX="28"
+        android:pivotY="28">
+        <!-- Alive Purple arc -->
+        <path
+            android:pathData="M28,3 A25,25 0 0,1 51.78,20.27"
+            android:strokeAlpha="0.92"
+            android:strokeColor="#4E2A84"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+        <!-- Alive Cyan arc -->
+        <path
+            android:pathData="M51.78,20.27 A25,25 0 0,1 42.69,48.23"
+            android:strokeAlpha="0.92"
+            android:strokeColor="#1CB5E0"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+        <!-- Alive Lime arc -->
+        <path
+            android:pathData="M42.69,48.23 A25,25 0 0,1 13.31,48.23"
+            android:strokeAlpha="0.92"
+            android:strokeColor="#96C93D"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+        <!-- Alive Orange arc -->
+        <path
+            android:pathData="M13.31,48.23 A25,25 0 0,1 4.22,20.27"
+            android:strokeAlpha="0.92"
+            android:strokeColor="#F0722E"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+        <!-- Alive Magenta arc -->
+        <path
+            android:pathData="M4.22,20.27 A25,25 0 0,1 28,3"
+            android:strokeAlpha="0.95"
+            android:strokeColor="#E81C7B"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.2" />
+    </group>
+</vector>

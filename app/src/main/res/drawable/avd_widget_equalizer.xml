@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/vd_widget_equalizer">
+    <target
+        android:name="eq_bar_1"
+        android:animation="@animator/widget_eq_bar1" />
+    <target
+        android:name="eq_bar_2"
+        android:animation="@animator/widget_eq_bar2" />
+    <target
+        android:name="eq_bar_3"
+        android:animation="@animator/widget_eq_bar3" />
+</animated-vector>

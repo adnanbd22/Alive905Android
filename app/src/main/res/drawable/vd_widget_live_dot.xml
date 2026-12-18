@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="10dp"
+    android:height="10dp"
+    android:viewportWidth="12"
+    android:viewportHeight="12">
+    <group
+        android:name="dot_halo_group"
+        android:pivotX="6"
+        android:pivotY="6">
+        <path
+            android:name="dot_halo_path"
+            android:fillAlpha="0.45"
+            android:fillColor="#E81C7B"
+            android:pathData="M6,0.5 A5.5,5.5 0 1,1 5.99,0.5z" />
+    </group>
+    <path
+        android:fillColor="#E81C7B"
+        android:pathData="M6,2.8 A3.2,3.2 0 1,1 5.99,2.8z" />
+</vector>
